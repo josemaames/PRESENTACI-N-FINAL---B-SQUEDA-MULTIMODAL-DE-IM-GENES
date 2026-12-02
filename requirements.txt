@@ -11,3 +11,4 @@ torchvision
 psycopg[binary,pool]
 pgvector
 sentencepiece
+protobuf
